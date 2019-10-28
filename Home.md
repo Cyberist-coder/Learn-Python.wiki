@@ -4,6 +4,6 @@ You can also follow this Account to get more information and [CSDN](https://blog
 
 - 2019-10-27 **_@Cyberist_** made a lot of contribution to it, and now it is what you have seen
 
-- 2019-10-28 This day **_@Cyberist_** fix some problems of the website, and then add a new section.
+- 2019-10-28 This day **_@Cyberist_** fixed some problems of the website, and then added a new section.
 
 
